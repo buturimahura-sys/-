@@ -13,11 +13,11 @@
   <body>
      <h1>憲政共和党のHP</h1>
      <p>2026年12月1日付で活動休止となりました。方針の決定ができしだい活動を再開します。</p>
-     <button onclick="ouen()">応援する</button>
+     <button onclick="goLink('https://buturimahura-sys.github.io/-/index.html') ">移動する</button>
      <p>＊追記：再開時期は三ヶ月後を目安としています。このサイトは簡素化されたものです。</p>
- <script>
-  function ouen(){
-    alert("ありがとうございます");
+<script>
+  function goLink(url) {
+    window.location.href = url; // 通常の遷移
   }
  </script>
   </body>
