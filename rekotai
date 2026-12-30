@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="ja">
+
+<head prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb# article: http://ogp.me/ns/website#">
+<meta charset="utf-8">
+<title>第68回日本レコード大賞 - 公益社団法人 日本作曲家協会</title>
+<meta name="description" content="日本作曲家協会主催：68回目の日本レコード大賞です。2026年12月30日に大賞が発表されます。">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="/assets/js/swiper-bundle.min.js"></script>
+<script src="/assets/js/lightbox.js"></script>
+<script src="/assets/js/fontawesome.all.min.js"></script>
+<link rel="stylesheet" href="/assets/css/common.css?d=20261228171447">
+<link rel="stylesheet" href="/assets/css/swiper.min.css">
+<link rel="stylesheet" href="/assets/css/lightbox.css">
+<link rel="stylesheet" href="/assets/css/fontawesome.all.min.css">
+<link rel="stylesheet" href="/assets/css/print.css" media="print">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MBGK0W8KG7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-MBGK0W8KG7');
+</script>
+
+<!-- Google Analytics Universal -->
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-66336195-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+
+
+<link rel="stylesheet" href="/assets/css/template.css?d=20261221110655">
+<link rel="canonical" href="https://www.jacompa.or.jp/record/68.php">
+<!-- OGP -->
+<meta property="og:type" content="article">
+<meta property="og:title" content="第68回日本レコード大賞 - 公益社団法人 日本作曲家協会">
+<meta property="og:description" content="日本作曲家協会主催：68回目の日本レコード大賞です。2026年12月30日に大賞が発表されます。">
+<meta property="og:url" content="/record/68.php">
+<meta property="og:site_name" content="公益社団法人 日本作曲家協会">
+<meta property="og:image" content="https://www.jacompa.or.jp/assets/images/common/ogp.jpg">
+<meta property="og:image:alt" content="第68回日本レコード大賞 - 公益社団法人 日本作曲家協会">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="第68回日本レコード大賞 - 公益社団法人 日本作曲家協会">
+<meta name="twitter:site" content="@jacompa_1958">
+<meta name="twitter:domain" content="jacompa.or.jp">
+<meta name="twitter:image:src" content="https://www.jacompa.or.jp/assets/images/common/ogp.jpg">
+<meta itemprop="description" content="日本作曲家協会主催：68回目の日本レコード大賞です。2026年12月30日に大賞が発表されます。">
+<link itemprop="url" href="/record/68.php">
+<link itemprop="image" href="https://www.jacompa.or.jp/assets/images/common/ogp.jpg">
+</head>
+<body>
+  
+<div class="headerWrap">
+  <div class="inner">
+    <header>
+      <h1><a href="https://www.jacompa.or.jp/"><img src="/assets/images/common/logo.png" alt="公益社団法人 日本作曲家協会（Jacompa）"></a></h1>
+    </header>
+    <nav>
+      <div class="hamburger _PCnone"><span></span></div>
+      <div class="slideToggle">
+        <div class="subContents">
+          <form method="get" class="search_box" action="https://www.google.com/search">
+            <input type="hidden" name="hl" value="ja">
+            <input type="hidden" name="as_sitesearch" value="https://www.jacompa.or.jp/">
+            <input type="text" name="q" class="search" placeholder="サイト内検索" value="">
+            <button class="submit" type="submit"><i class="fas fa-search" aria-hidden="true"></i></button>
+          </form>
+          <div class="contactForm _SPnone">
+            <a href="/contact/"><i class="fa-solid fa-envelope"></i>お問い合わせ</a>
+          </div>
+        </div>
+        <ul>
+          <li><a href="/"><i class="fa-solid fa-house"></i>HOME</a></li>
+          <li><a href="/about/"><i class="fa-solid fa-circle-info"></i>協会のご案内</a></li>
+          <li><a href="/board_member/"><i class="fa-solid fa-users"></i>役員紹介</a></li>
+          <li><a href="/admission/"><i class="fa-solid fa-door-open"></i>入会案内</a></li>
+          <li><a href="/magazine/"><i class="fa-solid fa-book-open"></i>会報</a></li>
+          <li><a href="/record/68.php"><i class="fa-solid fa-compact-disc"></i>日本レコード大賞</a></li>
+          <li><a href="/festival/2026.php"><i class="fa-solid fa-music"></i>音楽祭</a></li>
+          <li><a href="/song_contest/2027.php"><i class="fa-solid fa-trophy"></i>ソングコンテスト</a></li>
+          <li><a href="/welfare_activity/"><i class="fa-solid fa-school"></i>イベント・セミナー</a></li>
+          <li><a href="/memberlist/"><i class="fa-solid fa-address-book"></i>会員名簿</a></li>
+          <li><a href="/blog/"><i class="fa-solid fa-pen"></i>公式ブログ</a></li>
+          <li><a href="/disclosure/"><i class="fa-solid fa-folder-open"></i>情報公開</a></li>
+          <li class="_PCnone"><a href="/contact/"><i class="fa-solid fa-envelope"></i>お問い合わせ</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</div>
+
+<main>
+  <div class="breadcrumbs">
+    <div class="inner">
+      <div class="breadcrumbsItem">
+        <ul>
+          <li><a href="/"><i class="fa-solid fa-house"></i>HOME</a></li>
+          <li><a href="/record/">日本レコード大賞</a></li>
+          <li><a href="/record/68.php">第68回（2026年）</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  
+  <div class="subMainVisual">
+    <div class="inner">
+      <figure>
+        <img src="/assets/images/common/mv_7.jpg?20230208" alt="日本レコード大賞">
+        <figcaption>日本レコード大賞</figcaption>
+      </figure>
+    </div>
+  </div>
+    
+  <article class="entryArticle">
+    <div class="inner">
+      
+      <div class="entryHeader">
+        <div class="contentsInner">
+          <div class="entryTitle record">
+            <h2><img src="/assets/images/sub/record_logo.png" alt=""><strong>第68回日本レコード大賞</strong>
+            2026年（令和8年）12月30日</h2>
+            <span class="entryTitleSpan entryDate _align-left">
+              主催：公益社団法人 日本作曲家協会
+              
+              
+              <br>後援：ＴＢＳ
+              
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="entryContainer">
+        <div class="entryBody record">
+          <div class="contentsInner">
+            <div class="contentsArea">
+              
+              
+                <section class="entrySection">
+<h3>第68回レコード大賞各賞発表！<span style="font-size: 14px;">(2026/11/20更新)</span></h3>
+<p>　第68回日本レコード大賞の各賞が下記のとおり決定しました。</p>
+<p>　2026年12月30日17時30分よりTBSにおいて生放送される「輝く！日本レコード大賞」においてレコード大賞と最優秀新人賞が決定します。</p>
+</section>
+<section class="entrySection">
+<h5>2026年12月30日（水）午後5時30分から生放送！</h5>
+<p>TBS「輝く！日本レコード大賞」は、2026年12月30日（水）午後5時30分から生放送です。</p>
+</section>
+<section class="entrySection">
+<h4>優秀作品賞</h4>
+<div class="flexBox">
+<div class="flexBoxItem">
+<ul>
+<li>「愛のFIRE」　新浜レオン</li>
+<li>「It's Me」　ILLIT</li>
+<li>「恋、はじめました。」　＝LOVE</li>
+<li>「ジューンブライド」　SHOW-WA &amp; MATSURI</li>
+<li>「好きすぎて滅！」　M!LK</li>
+<li>「NON STOP」　HANA</li>
+<li>「ぱわーオブらぶ」　FRUITS ZIPPER</li>
+<li>「Brand New」　Mrs. GREEN APPLE</li>
+<li>「Missing」　BE:FIRST</li>
+<li>「結び」　Ayumu Imazu</li>
+</ul>
+<p>（曲名 50音順）</p>
+</div>
+</div>
+</section>
+<section class="entrySection">
+<h4>新人賞</h4>
+<ul>
+<li>SWEET STEADY</li>
+<li>STARGLOW</li>
+<li>モナキ</li>
+<li>Lienel</li>
+</ul>
+</section>
+<section class="entrySection">
+<h4>最優秀歌唱賞</h4>
+<ul>
+<li>アイナ・ジ・エンド</li>
+</ul>
+</section>
+<section class="entrySection">
+<h4>日本作曲家協会選奨</h4>
+<ul>
+<li>三山ひろし</li>
+</ul>
+</section>
+<section class="entrySection">
+<h4>日本作曲家協会名曲顕彰</h4>
+<ul>
+<li>「高校三年生」<br />歌手：舟木一夫　作曲：遠藤実　作詩：丘灯至夫</li>
+</ul>
+</section>
+<section class="entrySection">
+<h4>特別賞</h4>
+<ul>
+<li>EBiDAN</li>
+<li>&amp;TEAM</li>
+<li>スピッツ</li>
+<li>ハロー！プロジェクト</li>
+</ul>
+</section>
+<section class="entrySection">
+<h4>特別アルバム賞</h4>
+<ul>
+<li>「POPS」　Mrs. GREEN APPLE</li>
+</ul>
+</section>
+<section class="entrySection">
+<h4>特別国際音楽賞</h4>
+<ul>
+<li>CUTIE STREET</li>
+<li>CORTIS</li>
+<li>Number_i</li>
+</ul>
+</section>
+<section class="entrySection">
+<h4>作曲賞（演歌・歌謡曲部門）</h4>
+<ul>
+<li>水森英夫<br />曲名：「旅路」　歌唱：天童よしみ</li>
+</ul>
+<h4>作曲賞（ポップス部門）</h4>
+<ul>
+<li>大森元貴<br />曲名：「lulu.」　歌唱：Mrs. GREEN APPLE</li>
+</ul>
+</section>
+<section class="entrySection">
+<h4>作詩賞（演歌・歌謡曲部門）</h4>
+<ul>
+<li>秋元 康<br />曲名：「おんじい」　歌唱：西山琳久</li>
+</ul>
+<h4>作詩賞（ポップス部門）</h4>
+<ul>
+<li>はっとり<br />曲名：「運命さがし」　歌唱：マカロニえんぴつ</li>
+</ul>
+</section>
+<section class="entrySection">
+<h4>編曲賞（演歌・歌謡曲部門）</h4>
+<ul>
+<li>村松崇継<br />曲名：「この世は祭り」　歌唱：山内惠介</li>
+</ul>
+<h4>編曲賞（ポップス部門）</h4>
+<ul>
+<li>APAZZI<br />曲名：「愛くださいませ」　歌唱：≠ME</li>
+</ul>
+</section>
+<section class="entrySection">
+<h4>企画賞</h4>
+<ul>
+<li>「国士無双LOVE」　岡田紗佳</li>
+<li>「30th Anniversary」　PUFFY</li>
+<li>「The growing up train」　櫻坂46</li>
+<li>「八代亜紀 メモリアルBOX」　八代亜紀</li>
+</ul>
+</section>
+<section class="entrySection">
+<h4>功労賞</h4>
+<ul>
+<li>棚橋牧人</li>
+<li>豊田勝敏</li>
+</ul>
+</section>
+<section class="entrySection">
+<h4>特別功労賞</h4>
+<ul>
+<li>太田裕美</li>
+<li>影山時則</li>
+<li>久米宏</li>
+<li>菅原洋一</li>
+<li>鶴岡雅義</li>
+<li>橋本淳</li>
+<li>松原のぶえ</li>
+<li>三原綱木</li>
+<li>美輪明宏</li>
+<li>村沢良介</li>
+<li>悠木圭子</li>
+</ul>
+</section>
+              
+            </div>
+  <hr>
+
+<div class="entryPageNav">
+   <a href="/record/67.php" class="entryPrevious">&laquo; 第67回（2025年）</a>
+  
+</div>
+
+          </div>
+        </div>
+      
+      <aside>
+        
+          <div class="contentsInner">
+            <div class="contentsArea">
+              <ul>
+                <li><a href="/record/guideline/" class="buttonParts fastForward _fff _sp-center">日本レコード大賞 実施要項</a></li>
+        
+                <li><a href="/record/" class="buttonParts fastForward _fff _sp-center">歴代大賞一覧</a></li>
+        
+                <li>
+                  <div class="backnumber">
+                    <div class="backNumberInner">
+                      <div class="backNumberTitle">過去の記録</div>
+                      <script type="text/javascript">
+                        function url_jump() {
+                          document.former_list.select01.blur();
+                          var num = document.former_list.select01.selectedIndex;
+                          location.href = document.former_list.select01.options[num].value;
+                        }
+                      </script>
+                      <form name="former_list">
+                        <select name="select01" id="select01" onchange="url_jump();">
+                        
+                          
+                          <optgroup label="第1回～第10回">
+                          
+                            <option value="/record/1.php">第1回（1959）</option>
+                          
+                        
+                          
+                            <option value="/record/2.php">第2回（1960）</option>
+                          
+                        
+                          
+                            <option value="/record/3.php">第3回（1961）</option>
+                          
+                        
+                          
+                            <option value="/record/4.php">第4回（1962）</option>
+                          
+                        
+                          
+                            <option value="/record/5.php">第5回（1963）</option>
+                          
+                        
+                          
+                            <option value="/record/6.php">第6回（1964）</option>
+                          
+                        
+                          
+                            <option value="/record/7.php">第7回（1965）</option>
+                          
+                        
+                          
+                            <option value="/record/8.php">第8回（1966）</option>
+                          
+                        
+                          
+                            <option value="/record/9.php">第9回（1967）</option>
+                          
+                        
+                          
+                            <option value="/record/10.php">第10回（1968）</option>
+                          
+                          </optgroup>
+                          
+                        
+                        
+                          
+                          <optgroup label="第11回～第20回">
+                          
+                            <option value="/record/11.php">第11回（1969）</option>
+                          
+                        
+                          
+                            <option value="/record/12.php">第12回（1970）</option>
+                          
+                        
+                          
+                            <option value="/record/13.php">第13回（1971）</option>
+                          
+                        
+                          
+                            <option value="/record/14.php">第14回（1972）</option>
+                          
+                        
+                          
+                            <option value="/record/15.php">第15回（1973）</option>
+                          
+                        
+                          
+                            <option value="/record/16.php">第16回（1974）</option>
+                          
+                        
+                          
+                            <option value="/record/17.php">第17回（1975）</option>
+                          
+                        
+                          
+                            <option value="/record/18.php">第18回（1976）</option>
+                          
+                        
+                          
+                            <option value="/record/19.php">第19回（1977）</option>
+                          
+                        
+                          
+                            <option value="/record/20.php">第20回（1978）</option>
+                          
+                          </optgroup>
+                          
+                        
+                        
+                          
+                          <optgroup label="第21回～第30回">
+                          
+                            <option value="/record/21.php">第21回（1979）</option>
+                          
+                        
+                          
+                            <option value="/record/22.php">第22回（1980）</option>
+                          
+                        
+                          
+                            <option value="/record/23.php">第23回（1981）</option>
+                          
+                        
+                          
+                            <option value="/record/24.php">第24回（1982）</option>
+                          
+                        
+                          
+                            <option value="/record/25.php">第25回（1983）</option>
+                          
+                        
+                          
+                            <option value="/record/26.php">第26回（1984）</option>
+                          
+                        
+                          
+                            <option value="/record/27.php">第27回（1985）</option>
+                          
+                        
+                          
+                            <option value="/record/28.php">第28回（1986）</option>
+                          
+                        
+                          
+                            <option value="/record/29.php">第29回（1987）</option>
+                          
+                        
+                          
+                            <option value="/record/30.php">第30回（1988）</option>
+                          
+                          </optgroup>
+                          
+                        
+                        
+                          
+                          <optgroup label="第31回～第40回">
+                          
+                            <option value="/record/31.php">第31回（1989）</option>
+                          
+                        
+                          
+                            <option value="/record/32.php">第32回（1990）</option>
+                          
+                        
+                          
+                            <option value="/record/33.php">第33回（1991）</option>
+                          
+                        
+                          
+                            <option value="/record/34.php">第34回（1992）</option>
+                          
+                        
+                          
+                            <option value="/record/35.php">第35回（1993）</option>
+                          
+                        
+                          
+                            <option value="/record/36.php">第36回（1994）</option>
+                          
+                        
+                          
+                            <option value="/record/37.php">第37回（1995）</option>
+                          
+                        
+                          
+                            <option value="/record/38.php">第38回（1996）</option>
+                          
+                        
+                          
+                            <option value="/record/39.php">第39回（1997）</option>
+                          
+                        
+                          
+                            <option value="/record/40.php">第40回（1998）</option>
+                          
+                          </optgroup>
+                          
+                        
+                        
+                          
+                          <optgroup label="第41回～第50回">
+                          
+                            <option value="/record/41.php">第41回（1999）</option>
+                          
+                        
+                          
+                            <option value="/record/42.php">第42回（2000）</option>
+                          
+                        
+                          
+                            <option value="/record/43.php">第43回（2001）</option>
+                          
+                        
+                          
+                            <option value="/record/44.php">第44回（2002）</option>
+                          
+                        
+                          
+                            <option value="/record/45.php">第45回（2003）</option>
+                          
+                        
+                          
+                            <option value="/record/46.php">第46回（2004）</option>
+                          
+                        
+                          
+                            <option value="/record/47.php">第47回（2005）</option>
+                          
+                        
+                          
+                            <option value="/record/48.php">第48回（2006）</option>
+                          
+                        
+                          
+                            <option value="/record/49.php">第49回（2007）</option>
+                          
+                        
+                          
+                            <option value="/record/50.php">第50回（2008）</option>
+                          
+                          </optgroup>
+                          
+                        
+                        
+                          
+                          <optgroup label="第51回～第60回">
+                          
+                            <option value="/record/51.php">第51回（2009）</option>
+                          
+                        
+                          
+                            <option value="/record/52.php">第52回（2010）</option>
+                          
+                        
+                          
+                            <option value="/record/53.php">第53回（2011）</option>
+                          
+                        
+                          
+                            <option value="/record/54.php">第54回（2012）</option>
+                          
+                        
+                          
+                            <option value="/record/55.php">第55回（2013）</option>
+                          
+                        
+                          
+                            <option value="/record/56.php">第56回（2014）</option>
+                          
+                        
+                          
+                            <option value="/record/57.php">第57回（2015）</option>
+                          
+                        
+                          
+                            <option value="/record/58.php">第58回（2016）</option>
+                          
+                        
+                          
+                            <option value="/record/59.php">第59回（2017）</option>
+                          
+                        
+                          
+                            <option value="/record/60.php">第60回（2018）</option>
+                          
+                          </optgroup>
+                          
+                        
+                        
+                          
+                          <optgroup label="第61回～">
+                          
+                            <option value="/record/61.php">第61回（2019）</option>
+                          
+                        
+                          
+                            <option value="/record/62.php">第62回（2020）</option>
+                          
+                        
+                          
+                            <option value="/record/63.php">第63回（2021）</option>
+                          
+                        
+                          
+                            <option value="/record/64.php">第64回（2022）</option>
+                          
+                        
+                          
+                            <option value="/record/65.php">第65回（2023）</option>
+                          
+                        
+                          
+                            <option value="/record/66.php">第66回（2024）</option>
+                          
+                        
+                          
+                            <option value="/record/67.php">第67回（2025）</option>
+                          
+                        
+                          
+                            <option value="/record/68.php">第68回（2026）</option>
+                          
+                          </optgroup>
+                          
+                        
+                          <option value="#" selected>回を選択してください</option>
+                        </select>
+                      </form>
+                    </div>
+                  </div>
+                </li>                <li><a href="https://www.tbs.co.jp/recordaward/" class="buttonParts fastForward _fff _sp-center" target="_blank">TBS「輝く！日本レコード大賞」</a></li>
+              </ul>
+            </div>
+          </div>
+        
+        </aside>
+      </div>
+    </div>
+  </article>
+
+</main>
+
+<div class="footerWrap">
+  <div class="inner">
+    <footer>
+      <div class="footerLogo">
+        <img src="/assets/images/common/logo.png" alt="公益社団法人 日本作曲家協会（Jacompa）">
+        <a href="https://cpissl.cpi.ad.jp/cpissl/" target="_blank"><img src="https://cpissl.cpi.ad.jp/cpissl/images/cpitrustlogo.gif"></a>
+      </div>
+      <ul>
+        <li><a href="/">HOME</a></li>
+        <li><a href="/about/">協会のご案内</a></li>
+        <li><a href="/board_member/">役員紹介</a></li>
+        <li><a href="/admission/">入会案内</a></li>
+        <li><a href="/magazine/">会報</a></li>
+        <li><a href="/record/68.php">日本レコード大賞</a></li>
+        <li><a href="/festival/2026.php">音楽祭</a></li>
+        <li><a href="/song_contest/2027.php">ソングコンテスト</a></li>
+        <li><a href="/welfare_activity/">イベント・セミナー</a></li>
+        <li><a href="/memberlist/">会員名簿</a></li>
+        <li><a href="/blog/">公式ブログ</a></li>
+        <li><a href="/disclosure/">情報公開</a></li>
+        <li><a href="/contact/">お問い合わせ</a></li>
+        <li><a href="/privacy_policy/">プライバシーポリシー</a></li>
+        <li><a href="/sitemap/">サイトマップ</a></li>
+      </ul>
+    </footer>
+  </div>
+  <div class="footerBanners">
+    <ul>
+      <li><a href="https://www.moj.go.jp/hogo1/kouseihogoshinkou/hogo_hogo06.html" target="_blank">法務省・社会を明るくする運動</a></li>
+      <li><a href="https://www.jasrac.or.jp/" target="_blank"><img src="/assets/images/banners/jasrac.png" alt="一般社団法人日本音楽著作権協会（JASRAC）"></a></li>
+      <li><a href="https://www.tbs.co.jp/" target="_blank"><img src="/assets/images/banners/tbs_tv.png" alt="TBSテレビ"></a></li>
+      <li><a href="https://www.tbsradio.jp/" target="_blank"><img src="/assets/images/banners/tbs_radio.png" alt="TBSラジオ"></a></li>
+      <li><a href="https://www.tv-tokyo.co.jp/" target="_blank"><img src="/assets/images/banners/bs_tvtokyo.png" alt="BSテレ東"></a></li>
+      <li><a href="https://www.nhk.or.jp/" target="_blank">日本放送協会<br>（NHKオンライン）</a></li>
+      <li><a href="https://fca-rights.jp/" target="_blank"><img src="/assets/images/banners/fca.png" alt="日本音楽作家団体協議会（FCA）"></a></li>
+      <li><a href="https://jla-official.com/" target="_blank"><img src="/assets/images/banners/jla.png" alt="日本作詩家協会"></a></li>
+      <li><a href="http://the-suja.com/" target="_blank">日本音楽著作家連合<br>（SUJA）</a></li>
+      <li><a href="https://www.jcaa1970.com/" target="_blank">日本作編曲家協会<br>（JCAA）</a></li>
+      <li><a href="https://geidankyo.or.jp/" target="_blank">日本芸能実演家団体協議会<br>（芸団協）</a></li>
+      <li><a href="https://www.cpra.jp/" target="_blank">実演家著作隣接権センター<br>（CPRA）</a></li>
+      <li><a href="https://www.riaj.or.jp/" target="_blank">日本レコード協会<br>（RIAJ）</a></li>
+      <li><a href="https://mpaj.or.jp/" target="_blank"><img src="/assets/images/banners/mpa.png" alt="日本音楽出版社協会"></a></li>
+      <li><a href="https://www.jame.or.jp/" target="_blank">日本音楽事業者協会<br>（JAME）</a></li>
+      <li><a href="http://www.fmp.or.jp/" target="_blank">音楽制作者連盟<br>（FMP）</a></li>
+      <li><a href="https://www2.accsjp.or.jp/" target="_blank">コンピュータソフトウェア著作権協会（ACCS）</a></li>
+      <li><a href="https://www.j-gakufu.com/" target="_blank">日本楽譜出版協会<br>（JAMP）</a></li>
+      <li><a href="https://www.cric.or.jp/" target="_blank">著作権情報センター<br>（CRIC）</a></li>
+      <li><a href="http://www.sarah.or.jp/" target="_blank">私的録音録画補償金管理協会<br>（sarah）</a></li>
+      <li><a href="https://www.cars-music-copyright.jp/" target="_blank">楽譜コピー問題協議会<br>（CARS）</a></li>
+      <li><a href="https://ac-forum.jp/" target="_blank">文化芸術推進フォーラム</a></li>
+    </ul>
+  </div>
+  <div class="copyright">
+    &copy; Japan Composer's Association. All Rights Reserved.
+  </div>
+</div>
+
+<div class="scrollNav">
+  <a href="#">
+    <i class="fa-solid fa-caret-up"></i>
+    <i class="fa-solid fa-caret-up"></i>
+    <span>ページの<br>一番上に戻る</span>
+  </a>
+</div>
+<script>
+  //ハンバーガーメニューの開閉
+  $(function(){
+    $('.hamburger').on('click',function(){
+      $(this).toggleClass('open');
+      $('body').toggleClass('open');
+      $(this).next('.slideToggle').slideToggle();
+    });
+  });
+
+  //グローバルナビのactive判定
+  $(function(){
+    var $url = location.href.split('/');
+  console.log($url);
+    $('nav ul li').find('a').each(function(){
+      var $link = $(this).attr('href').split('/');
+  console.log($link);
+      if($link[1] === $url[3]){
+        $(this).addClass('active');
+      }
+    });
+  })
+
+  //フッターバナーの数の調整
+  $(function(){
+    var bannerNumber = $('.footerBanners li').length;
+    var lessBanner = bannerNumber % 7;
+    var addBanner = 7 - lessBanner;
+    for(var i = 1; i <= addBanner; i++){
+      $('.footerBanners ul').append('<li class="noneChild"/>');
+    }
+  })
+
+  //swiper.jsの初期化
+  const mySwiper = new Swiper('.swiper', {
+    // Optional parameters
+    loop: true,
+    slidesPerView: 1,
+    spaceBetween: 0,
+    allowTouchMove: true,
+
+    //autoplay: {
+    //  delay: 1000,
+    //  disableOnInteraction: false
+    //},
+    breakpoints: {
+     601: {
+       slidesPerView: 2
+     },
+     961: {
+       slidesPerView: 3
+     },
+    },
+
+    // Pagination
+    pagination: {
+      el: '.swiper-pagination',
+      clickable: true,
+      type: 'bullets'
+    },
+
+    // Navigation arrows
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev',
+    }
+  });
+
+  //記事内の画像の調整
+  $(function(){
+    $('.entryBody figure').each(function(){
+      var $this = $(this);
+      var caption = $this.children('img').attr('alt');
+      if(!caption) return;
+      caption = caption.replace(/　　　/g,"<br>");
+      $this.append('<figcaption>' + caption + '</figcaption>');
+    });
+  });
+  $(function(){
+    $('.entryBody figure a img').each(function(){
+      var $this = $(this);
+      var caption2 = $this.attr('alt');
+      if(!caption2) return;
+      caption2 = caption2.replace(/　　　/g,"<br>");
+      $this.parent('a').attr('data-title',caption2);
+      $this.parent('a').parent('figure').append('<figcaption>' + caption2 + '</figcaption>');
+    });
+  });
+</script>
+</body>
+
+</html>
