@@ -1,24 +1,84 @@
-<html>
+<!DOCTYPE html>
+<html lang="ja">
   <head>
+    <meta charset="UTF-8">
     <style>
-      h1{
-      color:black;
+      body {
+        margin: 0; /* バーを画面の端にぴったり付ける */
+        font-family: sans-serif;
       }
-      button{
-      color:white;
-      background-color:blue;
+
+      /* ナビゲーションバーのスタイル */
+      .navbar {
+        background-color: #1a237e; /* 落ち着いた紺色 */
+        display: flex;
+        justify-content: space-between; /* タイトルとメニューを左右に配置 */
+        align-items: center;
+        padding: 0 20px;
       }
-      </style>
+      .navbar-title {
+        color: white;
+        font-weight: bold;
+        text-decoration: none;
+        font-size: 1.1rem;
+      }
+      .navbar-list {
+        display: flex;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      .navbar-list a {
+        display: block;
+        color: white;
+        text-decoration: none;
+        padding: 15px 15px;
+      }
+      .navbar-list a:hover {
+        background-color: #303f9f; /* ホバー時の色 */
+      }
+
+      /* メインコンテンツの余白 */
+      .container {
+        padding: 20px;
+      }
+      h1 {
+        color: black;
+      }
+      button {
+        color: white;
+        background-color: blue;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+    </style>
   </head>
   <body>
-     <h1>憲政共和党のHP</h1>
-     <p>2026年12月1日付で活動休止となりました。方針の決定ができしだい活動を再開します。</p>
-     <button onclick="goLink('https://buturimahura-sys.github.io/-/index.html') ">移動する</button>
-     <p>＊追記：再開時期は三ヶ月後を目安としています。このサイトは簡素化されたものです。</p>
-<script>
-  function goLink(url) {
-    window.location.href = url; // 通常の遷移
-  }
- </script>
+
+    <!-- ナビゲーションバー -->
+    <nav class="navbar">
+      <a href="#" class="navbar-title">憲政共和党HP</a>
+      <ul class="navbar-list">
+        <li><a href="#">ホーム</a></li>
+        <li><a href="#">ニュース</a></li>
+        <li><a href="#">応援する</a></li>
+      </ul>
+    </nav>
+
+    <!-- 元のコンテンツ -->
+    <div class="container">
+      <h1>憲政共和党のHP</h1>
+      <p>2026年12月1日付で活動休止となりました。方針の決定ができしだい活動を再開します。</p>
+      <button onclick="goLink('https://buturimahura-sys.github.io/-/index.html')">移動する</button>
+      <p>＊追記：再開時期は三ヶ月後を目安としています。このサイトは簡素化されたものです。</p>
+    </div>
+
+    <script>
+      function goLink(url) {
+        window.location.href = url; // 通常の遷移
+      }
+    </script>
   </body>
 </html>
